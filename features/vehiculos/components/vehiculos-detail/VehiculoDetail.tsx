@@ -60,7 +60,7 @@ export const VehiculoDetail = ({ vehiculo }: VehiculoDetailProps) => {
               `${vehiculo.marca ?? ""} ${vehiculo.modelo ?? ""}`.trim() ||
               "Vehículo sin fotografía"
             }
-            className="aspect-[16/9] w-full max-w-56 shrink-0 rounded-lg object-cover sm:w-44"
+            className="aspect-video w-full max-w-56 shrink-0 rounded-lg object-cover sm:w-44"
           />
           <Separator
             orientation="vertical"

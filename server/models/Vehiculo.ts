@@ -22,6 +22,7 @@ export class VehiculoModelo extends Model<
   declare observaciones: string | null;
   declare foto: string | null;
   declare tipo: string;
+  declare usuarioId: number;
 }
 
 VehiculoModelo.init(
@@ -70,6 +71,10 @@ VehiculoModelo.init(
     },
     tipo: {
       type: DataTypes.TEXT,
+      allowNull: false,
+    },
+    usuarioId: {
+      type: DataTypes.INTEGER,
       allowNull: false,
     },
   },
